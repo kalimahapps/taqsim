@@ -1,0 +1,57 @@
+{
+	"bundle": {
+		"active": true,
+		"targets": "msi",
+		"windows": {
+			"certificateThumbprint": null,
+			"digestAlgorithm": "sha256",
+			"timestampUrl": ""
+		},
+		"icon": [
+			"icons/32x32.png",
+			"icons/128x128.png",
+			"icons/128x128@2x.png",
+			"icons/icon.icns",
+			"icons/icon.ico"
+		],
+		"resources": ["assets/"],
+		"externalBin": [],
+		"copyright": "",
+		"category": "DeveloperTool",
+		"shortDescription": "",
+		"longDescription": "",
+		"macOS": {},
+		"linux": {
+			"deb": {}
+		}
+	},
+	"build": {
+		"beforeBuildCommand": "pnpm run generate",
+		"frontendDist": "../dist",
+		"beforeDevCommand": "pnpm run dev",
+		"devUrl": "http://localhost:3000"
+	},
+	"productName": "Taqsim",
+	"identifier": "com.kalimahapps.taqsim",
+	"plugins": {},
+	"app": {
+		"windows": [
+			{
+				"title": "Taqsim",
+				"width": 1366,
+				"height": 768,
+				"minWidth": 375,
+				"minHeight": 812,
+				"resizable": true,
+				"fullscreen": false
+			}
+		],
+		"security": {
+			"csp": null,
+			 "assetProtocol": {
+				"enable": true,
+				"scope": ["**"]
+			}
+		}
+	}
+}

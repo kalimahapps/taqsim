@@ -1,0 +1,28 @@
+[package]
+name = "taqsim"
+version = "1.0.0"
+description = "Easily slice your video files into smaller segments."
+authors = [ "Abdul Al-Hasany" ]
+license = "GPL"
+repository = "https://github.com/kalimahapps/taqsim"
+edition = "2021"
+
+[lib]
+name = "taqsim_lib"
+crate-type = [
+  "staticlib",
+  "cdylib",
+  "rlib"
+]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["protocol-asset", "unstable"] }
+tauri-plugin-opener = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tauri-plugin-fs = "2.4.2"
+tauri-plugin-store = "2.4.0"
+tauri-plugin-dialog = "2"
