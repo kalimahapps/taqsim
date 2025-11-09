@@ -8,13 +8,17 @@
   Built with Nuxt 4 and Tauri
 </div>
 
----
+
+<br>
+<div align="center">
+<img src="screenshots/1.png" alt="Taqsim Screenshot 1" width="600">
+</div>
+
 
 ## 📥 Download
 
 Download the latest version from the [Releases Page](https://github.com/kalimahapps/taqsim/releases)
 
----
 
 ## ✨ Features
 
